@@ -605,6 +605,17 @@
     github = "superflash41";
     githubId = 102434258;
   };
+  tomeon = {
+    email = "tomeon@dogea.red";
+    github = "tomeon";
+    githubId = 1287639;
+    keys = [
+      {
+        longkeyid = "ecdsa-sha2-nistp256/0xDBFCDAE019DA7DC1";
+        fingerprint = "B7A2 196C 4EB2 7F80 DBFC DAE0 19DA 7DC1";
+      }
+    ];
+  };
   vidhanio = {
     name = "Vidhan Bhatt";
     email = "me@vidhan.io";
